@@ -1,0 +1,8 @@
+authentification:
+  username:amine
+  password:aminesed
+Starting the honeypot:
+  sudo su - cowrie # changing the user to cowrie
+  cd cowrie
+  source cowrie-env/bin/activate # to activate the virtual env
+  AUTHBIN_ENABLED=yes cowrie-env/bin/cowrie start
